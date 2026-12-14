@@ -17,7 +17,7 @@ export default {
     forgotPassword: "我忘記密碼了～",
     titlePrefix: "\\歡迎登入 ",
     titlePostfix: " ～/",
-    info: "請到您的聯絡信箱收取驗證碼，並填入以下空格～",
+    info: "如果您已註冊，請到您的聯絡信箱收取驗證碼，並填入以下空格～",
     submit: "登入",
   },
   init: {
