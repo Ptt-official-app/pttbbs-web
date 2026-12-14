@@ -17,7 +17,7 @@ export default {
     forgotPassword: "Forgot Password～",
     titlePrefix: "\\Welcome to Login ",
     titlePostfix: " ～/",
-    info: "Please check email for the pass-code.",
+    info: "Please check your email for the passcode if you've registered.",
     submit: "Login",
   },
   init: {
